@@ -7,7 +7,7 @@ import android.webkit.WebViewClient;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
-    private static final String APP_URL = "https://rananadeemasghar-a11y.github.io/crewroster/";
+    private static final String APP_URL = "https://rananadeemasghar-a11y.github.io/crewroster/CrewRoster.html";
     private WebView webView;
 
     @Override
