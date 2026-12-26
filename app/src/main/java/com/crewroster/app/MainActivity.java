@@ -14,7 +14,7 @@ import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
-    private static final String APP_URL = "https://rananadeemasghar-a11y.github.io/crewroster/CrewRoster.html";
+    private static final String APP_URL = "file:///android_asset/CrewRoster.html";
     private WebView webView;
     private ValueCallback<Uri[]> filePathCallback;
 
