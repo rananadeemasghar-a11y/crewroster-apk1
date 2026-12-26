@@ -57,7 +57,10 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, String url) {
                 if (url == null) return false;
-                if (url.startsWith("https://rananadeemasghar-a11y.github.io/")) {
+                if (url.startsWith("file:///android_asset/")) {
+    return false;
+                }
+                
                     return false;
                 }
                 Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
